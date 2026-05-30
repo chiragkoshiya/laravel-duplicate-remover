@@ -269,7 +269,7 @@ MAIL_HOST=smtp.mailtrap.io
 MAIL_PORT=587
 MAIL_USERNAME=your_mail_username
 MAIL_PASSWORD=your_mail_password
-MAIL_FROM_ADDRESS=no-reply@buildformula.com
+MAIL_FROM_ADDRESS=no-reply@realestate-broker.com
 MAIL_FROM_NAME="${APP_NAME}"
 
 # Sanctum
